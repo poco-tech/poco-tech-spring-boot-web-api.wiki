@@ -13,4 +13,5 @@
 
 ## OpenAPI Generator Gradle Plugin
  
+- https://openapi-generator.tech/docs/plugins/#gradle
 - https://github.com/OpenAPITools/openapi-generator/blob/master/modules/openapi-generator-gradle-plugin/README.adoc
